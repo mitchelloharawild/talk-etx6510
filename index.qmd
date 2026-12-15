@@ -15,6 +15,15 @@ format:
     include-after-body: animate.html
 callout-appearance: simple
 bibliography: citations.bib
+pagetitle: "Reconciliation of structured time series forecasts with graphs"
+date: 2023-10-18
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "ETX6510 assignment"
+  event-place: "Melbourne, Australia"
+slides-hub:
+  slug: etx6510
+  listed: false
 ---
 
 ```{r}
