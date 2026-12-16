@@ -21,7 +21,8 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "ETX6510 assignment"
   event-place: "Melbourne, Australia"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: etx6510
   listed: false
 ---
